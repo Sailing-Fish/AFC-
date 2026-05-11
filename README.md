@@ -1,27 +1,5 @@
 # AFC 事实性校验 — 项目文档
 
-> **提交者**: 林远航  
-> **仓库**: git.tencent.com/coypxie/cocraw  
-> **当前版本**: v6.0
-> **交付模型**: gpt-4o（本地测试用 kimi-k2.5 / deepseek v3.2）
-
----
-
-
-
-## 📁 文件清单
-
-| 文件 | 说明 | 角色 |
-|------|------|------|
-| `SKILL.md` | 解题 Skill 文档（OpenClaw Skill 格式） | 解题思路与执行步骤 |
-| `solve.py` | 主解题脚本 v6（P0 Bug修复+并发搜索冲刺版） | ✅ 核心执行文件 |
-| `data.json` | 输入数据 | 待核查数据 |
-| `output/results.json` | 运行输出结果 | 预测输出 |
-| `README.md` | 本文件 — 项目文档与变更日志 | 项目文档 |
-| `.env` | API 密钥配置（需填写 OPENAI_API_KEY, OPENAI_BASE_URL） | 环境配置 |
-
----
-
 ## 🔄 变更日志
 
 ### v6.0 — 2026-05-07 — P0 Bug 修复 + 并发搜索冲刺版
